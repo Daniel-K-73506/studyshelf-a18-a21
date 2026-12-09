@@ -1,0 +1,10 @@
+[
+ {"id":"Q1","query":"How can I combine relational tables to answer questions about business data?","relevant_ids":[1,2]},
+ {"id":"Q2","query":"Protect users personal information with access controls and data retention rules","relevant_ids":[10,9]},
+ {"id":"Q3","query":"Learn repeatable software tests and how to cover failure cases","relevant_ids":[16]},
+ {"id":"Q4","query":"How do artificial intelligence models learn and how are they evaluated?","relevant_ids":[4,15]},
+ {"id":"Q5","query":"Understand how information travels between computers across the internet","relevant_ids":[8]},
+ {"id":"Q6","query":"Make charts that explain data trends to a nontechnical audience","relevant_ids":[5]},
+ {"id":"Q7","query":"Beginner coding fundamentals such as functions, loops and variables","relevant_ids":[3]},
+ {"id":"Q8","query":"Design backend endpoints with input validation and clear error responses","relevant_ids":[7,9]}
+]

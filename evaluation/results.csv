@@ -1,0 +1,17 @@
+query_id,query,mode,relevant_ids,result_ids,precision_at_5,recall_at_5,latency_ms_median,latency_ms_p95,runs,corpus_size
+Q1,How can I combine relational tables to answer questions about business data?,keyword,"[1, 2]","[2, 1, 8, 14, 5]",0.4,1.0,2.257,2.894,5,16
+Q1,How can I combine relational tables to answer questions about business data?,semantic,"[1, 2]","[2, 1, 14, 5, 7]",0.4,1.0,15.848,17.894,5,16
+Q2,Protect users personal information with access controls and data retention rules,keyword,"[9, 10]","[10, 9, 7, 4, 5]",0.4,1.0,2.407,3.014,5,16
+Q2,Protect users personal information with access controls and data retention rules,semantic,"[9, 10]","[10, 9, 14, 2, 1]",0.4,1.0,14.585,16.75,5,16
+Q3,Learn repeatable software tests and how to cover failure cases,keyword,[16],"[16, 8, 7, 2, 5]",0.2,1.0,2.395,2.528,5,16
+Q3,Learn repeatable software tests and how to cover failure cases,semantic,[16],"[16, 3, 12, 8, 9]",0.2,1.0,15.63,20.294,5,16
+Q4,How do artificial intelligence models learn and how are they evaluated?,keyword,"[4, 15]","[2, 8, 5, 7, 4]",0.2,0.5,4.94,5.082,5,16
+Q4,How do artificial intelligence models learn and how are they evaluated?,semantic,"[4, 15]","[15, 4, 12, 3, 16]",0.4,1.0,17.894,20.269,5,16
+Q5,Understand how information travels between computers across the internet,keyword,[8],"[8, 2, 10, 14, 11]",0.2,1.0,2.145,2.336,5,16
+Q5,Understand how information travels between computers across the internet,semantic,[8],"[8, 2, 14, 10, 5]",0.2,1.0,14.669,16.307,5,16
+Q6,Make charts that explain data trends to a nontechnical audience,keyword,[5],"[5, 7, 6, 10, 13]",0.2,1.0,2.453,2.744,5,16
+Q6,Make charts that explain data trends to a nontechnical audience,semantic,[5],"[5, 1, 2, 13, 14]",0.2,1.0,16.069,16.935,5,16
+Q7,"Beginner coding fundamentals such as functions, loops and variables",keyword,[3],"[3, 9, 1, 16, 7]",0.2,1.0,2.298,4.687,5,16
+Q7,"Beginner coding fundamentals such as functions, loops and variables",semantic,[3],"[3, 12, 9, 1, 5]",0.2,1.0,14.453,15.923,5,16
+Q8,Design backend endpoints with input validation and clear error responses,keyword,"[7, 9]","[7, 9, 6, 12, 4]",0.4,1.0,2.13,4.147,5,16
+Q8,Design backend endpoints with input validation and clear error responses,semantic,"[7, 9]","[7, 9, 13, 16, 14]",0.4,1.0,14.567,18.342,5,16

@@ -1,0 +1,368 @@
+{
+  "corpus_size": 16,
+  "queries": 8,
+  "runs_per_query_mode": 5,
+  "metric_note": "P@5=hits/5; Recall@5=hits/judged relevant IDs. Human relevance labels are in queries.json.",
+  "summary": {
+    "keyword": {
+      "queries": 8,
+      "mean_precision_at_5": 0.275,
+      "mean_recall_at_5": 0.9375,
+      "median_query_latency_ms": 2.346,
+      "mean_query_latency_ms": 2.628
+    },
+    "semantic": {
+      "queries": 8,
+      "mean_precision_at_5": 0.3,
+      "mean_recall_at_5": 1.0,
+      "median_query_latency_ms": 15.149,
+      "mean_query_latency_ms": 15.464
+    }
+  },
+  "results": [
+    {
+      "query_id": "Q1",
+      "query": "How can I combine relational tables to answer questions about business data?",
+      "mode": "keyword",
+      "relevant_ids": [
+        1,
+        2
+      ],
+      "result_ids": [
+        2,
+        1,
+        8,
+        14,
+        5
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.257,
+      "latency_ms_p95": 2.894,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q1",
+      "query": "How can I combine relational tables to answer questions about business data?",
+      "mode": "semantic",
+      "relevant_ids": [
+        1,
+        2
+      ],
+      "result_ids": [
+        2,
+        1,
+        14,
+        5,
+        7
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 15.848,
+      "latency_ms_p95": 17.894,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q2",
+      "query": "Protect users personal information with access controls and data retention rules",
+      "mode": "keyword",
+      "relevant_ids": [
+        9,
+        10
+      ],
+      "result_ids": [
+        10,
+        9,
+        7,
+        4,
+        5
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.407,
+      "latency_ms_p95": 3.014,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q2",
+      "query": "Protect users personal information with access controls and data retention rules",
+      "mode": "semantic",
+      "relevant_ids": [
+        9,
+        10
+      ],
+      "result_ids": [
+        10,
+        9,
+        14,
+        2,
+        1
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 14.585,
+      "latency_ms_p95": 16.75,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q3",
+      "query": "Learn repeatable software tests and how to cover failure cases",
+      "mode": "keyword",
+      "relevant_ids": [
+        16
+      ],
+      "result_ids": [
+        16,
+        8,
+        7,
+        2,
+        5
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.395,
+      "latency_ms_p95": 2.528,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q3",
+      "query": "Learn repeatable software tests and how to cover failure cases",
+      "mode": "semantic",
+      "relevant_ids": [
+        16
+      ],
+      "result_ids": [
+        16,
+        3,
+        12,
+        8,
+        9
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 15.63,
+      "latency_ms_p95": 20.294,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q4",
+      "query": "How do artificial intelligence models learn and how are they evaluated?",
+      "mode": "keyword",
+      "relevant_ids": [
+        4,
+        15
+      ],
+      "result_ids": [
+        2,
+        8,
+        5,
+        7,
+        4
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 0.5,
+      "latency_ms_median": 4.94,
+      "latency_ms_p95": 5.082,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q4",
+      "query": "How do artificial intelligence models learn and how are they evaluated?",
+      "mode": "semantic",
+      "relevant_ids": [
+        4,
+        15
+      ],
+      "result_ids": [
+        15,
+        4,
+        12,
+        3,
+        16
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 17.894,
+      "latency_ms_p95": 20.269,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q5",
+      "query": "Understand how information travels between computers across the internet",
+      "mode": "keyword",
+      "relevant_ids": [
+        8
+      ],
+      "result_ids": [
+        8,
+        2,
+        10,
+        14,
+        11
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.145,
+      "latency_ms_p95": 2.336,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q5",
+      "query": "Understand how information travels between computers across the internet",
+      "mode": "semantic",
+      "relevant_ids": [
+        8
+      ],
+      "result_ids": [
+        8,
+        2,
+        14,
+        10,
+        5
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 14.669,
+      "latency_ms_p95": 16.307,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q6",
+      "query": "Make charts that explain data trends to a nontechnical audience",
+      "mode": "keyword",
+      "relevant_ids": [
+        5
+      ],
+      "result_ids": [
+        5,
+        7,
+        6,
+        10,
+        13
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.453,
+      "latency_ms_p95": 2.744,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q6",
+      "query": "Make charts that explain data trends to a nontechnical audience",
+      "mode": "semantic",
+      "relevant_ids": [
+        5
+      ],
+      "result_ids": [
+        5,
+        1,
+        2,
+        13,
+        14
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 16.069,
+      "latency_ms_p95": 16.935,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q7",
+      "query": "Beginner coding fundamentals such as functions, loops and variables",
+      "mode": "keyword",
+      "relevant_ids": [
+        3
+      ],
+      "result_ids": [
+        3,
+        9,
+        1,
+        16,
+        7
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.298,
+      "latency_ms_p95": 4.687,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q7",
+      "query": "Beginner coding fundamentals such as functions, loops and variables",
+      "mode": "semantic",
+      "relevant_ids": [
+        3
+      ],
+      "result_ids": [
+        3,
+        12,
+        9,
+        1,
+        5
+      ],
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 14.453,
+      "latency_ms_p95": 15.923,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q8",
+      "query": "Design backend endpoints with input validation and clear error responses",
+      "mode": "keyword",
+      "relevant_ids": [
+        7,
+        9
+      ],
+      "result_ids": [
+        7,
+        9,
+        6,
+        12,
+        4
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 2.13,
+      "latency_ms_p95": 4.147,
+      "runs": 5,
+      "corpus_size": 16
+    },
+    {
+      "query_id": "Q8",
+      "query": "Design backend endpoints with input validation and clear error responses",
+      "mode": "semantic",
+      "relevant_ids": [
+        7,
+        9
+      ],
+      "result_ids": [
+        7,
+        9,
+        13,
+        16,
+        14
+      ],
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0,
+      "latency_ms_median": 14.567,
+      "latency_ms_p95": 18.342,
+      "runs": 5,
+      "corpus_size": 16
+    }
+  ]
+}
